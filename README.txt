@@ -109,10 +109,7 @@ The repository is organized as follows:
       Final_Analytic_Files/     Analytic .dta files (NOT included; add
                                 this folder after obtaining the data)
 
-Results/ contains the tables as produced for the published paper (column
-headers in Tables 4-6, B1, and E1 were relabeled so site names match the
-paper). Running the code overwrites these files.
-
+Results/ contains the tables as produced for the published paper.
 
 -------------------------------------------------------------------------------
 6. INSTRUCTIONS TO REPLICATORS
