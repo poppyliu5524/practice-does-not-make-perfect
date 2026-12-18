@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Never commit participant-level data
+*.dta
+*.csv
+*.sav
+*.log
+*.smcl
+Final_Analytic_Files/
+
+# Excel lock files
+~$*
